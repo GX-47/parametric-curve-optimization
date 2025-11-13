@@ -1,0 +1,18 @@
+PARAMETRIC CURVE FITTING SOLUTION
+======================================================================
+
+Final Parameters:
+θ = 30.001267 degrees
+θ = 0.523621 radians
+M = 0.029998
+X = 55.001323
+
+LaTeX Format (for submission):
+\left(t\cdot\cos(0.523621) - e^{0.029998\left|t\right|}\cdot\sin(0.3t)\sin(0.523621) + 55.001323, 42 + t\cdot\sin(0.523621) + e^{0.029998\left|t\right|}\cdot\sin(0.3t)\cos(0.523621)\right)
+
+Plain Format:
+(t·cos(0.523621) - e^(0.029998|t|)·sin(0.3t)·sin(0.523621) + 55.001323, 42 + t·sin(0.523621) + e^(0.029998|t|)·sin(0.3t)·cos(0.523621))
+
+Assessment Metrics:
+L1 Distance: 0.027711
+MSE Objective: 0.000330
