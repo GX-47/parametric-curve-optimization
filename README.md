@@ -24,14 +24,12 @@ Find the optimal values of θ, M, and X that best fit the observed data points, 
 ## Final Solution
 
 ```latex
-\left(t\cdot\cos(\pi/6) - e^{0.03\left|t\right|}\cdot\sin(0.3t)\sin(\pi/6) + 55, 
-42 + t\cdot\sin(\pi/6) + e^{0.03\left|t\right|}\cdot\sin(0.3t)\cos(\pi/6)\right)
+\left(t\cdot\cos(\pi/6) - e^{0.03\left|t\right|}\cdot\sin(0.3t)\sin(\pi/6) + 55, 42 + t\cdot\sin(\pi/6) + e^{0.03\left|t\right|}\cdot\sin(0.3t)\cos(\pi/6)\right)
 ```
 
 Or in decimal form:
 ```latex
-\left(t\cdot\cos(0.523599) - e^{0.03\left|t\right|}\cdot\sin(0.3t)\sin(0.523599) + 55, 
-42 + t\cdot\sin(0.523599) + e^{0.03\left|t\right|}\cdot\sin(0.3t)\cos(0.523599)\right)
+\left(t\cdot\cos(0.523599) - e^{0.03\left|t\right|}\cdot\sin(0.3t)\sin(0.523599) + 55, 42 + t\cdot\sin(0.523599) + e^{0.03\left|t\right|}\cdot\sin(0.3t)\cos(0.523599)\right)
 ```
 
 **Where:**
